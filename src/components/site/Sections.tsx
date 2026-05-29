@@ -1,4 +1,4 @@
-import { MessageCircle, Mail, Youtube, Instagram, Twitter, ExternalLink, Plus } from "lucide-react";
+import { MessageCircle, Mail, AtSign, Globe, ExternalLink, Plus } from "lucide-react";
 import { Section, SectionHeading, Reveal } from "./Section";
 import { profileData } from "@/data/profileData";
 import { services } from "@/data/services";

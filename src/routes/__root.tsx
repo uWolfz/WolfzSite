@@ -77,14 +77,18 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
+      { title: "Wolfz - Caster, creator e produtor de eventos." },
+      { name: "description", content: "Wolfz: narração, eventos, publicidade e produção no universo dos eSports." },
       { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { property: "og:title", content: "Wolfz - Caster, creator e produtor de eventos." },
+      { property: "og:description", content: "Wolfz: narração, eventos, publicidade e produção no universo dos eSports." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
       { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:title", content: "Wolfz - Caster, creator e produtor de eventos." },
+      { name: "twitter:description", content: "Wolfz: narração, eventos, publicidade e produção no universo dos eSports." },
+      { property: "og:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/2KQ919un03TcTPw0Lh7eyP95dN53/social-images/social-1780084595488-Banner_-_Wolfz_Twitch.webp" },
+      { name: "twitter:image", content: "https://storage.googleapis.com/gpt-engineer-file-uploads/2KQ919un03TcTPw0Lh7eyP95dN53/social-images/social-1780084595488-Banner_-_Wolfz_Twitch.webp" },
     ],
     links: [
       {

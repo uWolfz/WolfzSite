@@ -376,10 +376,10 @@ export function ContactSection() {
             <Mail className="h-5 w-5" aria-hidden="true" /> Enviar e-mail
           </a>
           <a href={contactLinks.socials.instagram} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 font-semibold transition-colors hover:border-cyan hover:text-cyan">
-            <Instagram className="h-5 w-5" aria-hidden="true" /> Ver Instagram
+            <AtSign className="h-5 w-5" aria-hidden="true" /> Ver Instagram
           </a>
           <a href={contactLinks.socials.youtube} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 rounded-full border border-border px-6 py-3 font-semibold transition-colors hover:border-cyan hover:text-cyan">
-            <Youtube className="h-5 w-5" aria-hidden="true" /> Ver YouTube
+            <Globe className="h-5 w-5" aria-hidden="true" /> Ver YouTube
           </a>
         </div>
         <div className="rounded-2xl border border-border bg-card p-6">

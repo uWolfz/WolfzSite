@@ -10,11 +10,23 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as NarradorDeEsportsRouteImport } from './routes/narrador-de-esports'
+import { Route as CasterEsportsRouteImport } from './routes/caster-esports'
 import { Route as IndexRouteImport } from './routes/index'
 
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   id: '/sitemap.xml',
   path: '/sitemap.xml',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NarradorDeEsportsRoute = NarradorDeEsportsRouteImport.update({
+  id: '/narrador-de-esports',
+  path: '/narrador-de-esports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasterEsportsRoute = CasterEsportsRouteImport.update({
+  id: '/caster-esports',
+  path: '/caster-esports',
   getParentRoute: () => rootRouteImport,
 } as any)
 const IndexRoute = IndexRouteImport.update({
@@ -25,27 +37,40 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/caster-esports': typeof CasterEsportsRoute
+  '/narrador-de-esports': typeof NarradorDeEsportsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/caster-esports': typeof CasterEsportsRoute
+  '/narrador-de-esports': typeof NarradorDeEsportsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/caster-esports': typeof CasterEsportsRoute
+  '/narrador-de-esports': typeof NarradorDeEsportsRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/sitemap.xml'
+  fullPaths: '/' | '/caster-esports' | '/narrador-de-esports' | '/sitemap.xml'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/sitemap.xml'
-  id: '__root__' | '/' | '/sitemap.xml'
+  to: '/' | '/caster-esports' | '/narrador-de-esports' | '/sitemap.xml'
+  id:
+    | '__root__'
+    | '/'
+    | '/caster-esports'
+    | '/narrador-de-esports'
+    | '/sitemap.xml'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CasterEsportsRoute: typeof CasterEsportsRoute
+  NarradorDeEsportsRoute: typeof NarradorDeEsportsRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
 }
 
@@ -56,6 +81,20 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/narrador-de-esports': {
+      id: '/narrador-de-esports'
+      path: '/narrador-de-esports'
+      fullPath: '/narrador-de-esports'
+      preLoaderRoute: typeof NarradorDeEsportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/caster-esports': {
+      id: '/caster-esports'
+      path: '/caster-esports'
+      fullPath: '/caster-esports'
+      preLoaderRoute: typeof CasterEsportsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -70,8 +109,20 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CasterEsportsRoute: CasterEsportsRoute,
+  NarradorDeEsportsRoute: NarradorDeEsportsRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)
   ._addFileTypes<FileRouteTypes>()
+
+import type { getRouter } from './router.tsx'
+import type { startInstance } from './start.ts'
+declare module '@tanstack/react-start' {
+  interface Register {
+    ssr: true
+    router: Awaited<ReturnType<typeof getRouter>>
+    config: Awaited<ReturnType<typeof startInstance.getOptions>>
+  }
+}

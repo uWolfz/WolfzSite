@@ -365,9 +365,9 @@ export function TalksSection() {
       <p className="mb-7 max-w-2xl text-muted-foreground">
         Wolfz participa de eventos, talks e painéis sobre carreira, criação de conteúdo, comunidades, bastidores de transmissão e oportunidades no mercado gamer.
       </p>
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {talkTopics.map((t) => (
-          <div key={t} className="flex items-center rounded-xl border border-border bg-card p-4 text-sm font-medium">
+          <div key={t} className="flex items-center justify-center rounded-xl border border-border bg-card p-4 text-center text-sm font-medium">
             {t}
           </div>
         ))}

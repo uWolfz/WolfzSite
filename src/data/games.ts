@@ -17,4 +17,5 @@ export const games: string[] = [
   "Jogos mobile",
   "Futebol digital",
   "Comunidades competitivas",
+  "Eventos presenciais",
 ];

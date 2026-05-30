@@ -1,6 +1,6 @@
 import { useState } from "react";
 import {
-  MessageCircle, Mail, Instagram, Youtube, Linkedin, Twitter, Music2,
+  MessageCircle, Mail, Play, Camera, Briefcase, AtSign, Music2,
   Mic, Presentation, Video, Megaphone, Tv, Users, Radio, GraduationCap,
   ExternalLink, ChevronDown, ArrowRight, type LucideIcon,
 } from "lucide-react";
@@ -20,7 +20,7 @@ import { images } from "@/data/images";
 
 const iconMap: Record<string, LucideIcon> = {
   Mic, Presentation, Video, Megaphone, Tv, Users, Radio, GraduationCap,
-  Youtube, Instagram, Twitter, Music2, Linkedin,
+  Youtube: Play, Instagram: Camera, Twitter: AtSign, Music2, Linkedin: Briefcase,
 };
 
 // ===================== SOBRE =====================

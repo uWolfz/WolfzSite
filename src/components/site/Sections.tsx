@@ -289,7 +289,7 @@ export function SocialSection() {
       </p>
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {socialStats.map((p) => {
-          const Icon = iconMap[p.icon] ?? Youtube;
+          const Icon = iconMap[p.icon] ?? Play;
           return (
             <div key={p.key} className="flex flex-col rounded-2xl border border-border bg-card p-5">
               <div className="flex items-center justify-between">
@@ -461,13 +461,13 @@ export function ContactSection() {
               <CTA href={contactLinks.emailLink} variant="outline" external={false} fullWidth icon={<Mail className="h-5 w-5" aria-hidden="true" />}>
                 Enviar e-mail
               </CTA>
-              <CTA href={contactLinks.socials.instagram} variant="outline" fullWidth icon={<Instagram className="h-5 w-5" aria-hidden="true" />}>
+              <CTA href={contactLinks.socials.instagram} variant="outline" fullWidth icon={<Camera className="h-5 w-5" aria-hidden="true" />}>
                 Ver Instagram
               </CTA>
-              <CTA href={contactLinks.socials.youtube} variant="outline" fullWidth icon={<Youtube className="h-5 w-5" aria-hidden="true" />}>
+              <CTA href={contactLinks.socials.youtube} variant="outline" fullWidth icon={<Play className="h-5 w-5" aria-hidden="true" />}>
                 Ver YouTube
               </CTA>
-              <CTA href={contactLinks.socials.linkedin} variant="outline" fullWidth icon={<Linkedin className="h-5 w-5" aria-hidden="true" />}>
+              <CTA href={contactLinks.socials.linkedin} variant="outline" fullWidth icon={<Briefcase className="h-5 w-5" aria-hidden="true" />}>
                 Ver LinkedIn
               </CTA>
             </div>

@@ -121,6 +121,7 @@ const tagColors: Record<string, string> = {
   Evento: "text-foreground border-border bg-secondary",
   "Watch party": "text-blue border-blue/30 bg-blue/10",
   Presencial: "text-arretados-yellow border-arretados-yellow/30 bg-arretados-yellow/10",
+  Arretados: "text-arretados-red border-arretados-red/30 bg-arretados-red/10",
 };
 
 export function FeaturedWorks() {

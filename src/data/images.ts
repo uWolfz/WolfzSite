@@ -4,7 +4,7 @@
 // ===========================================================
 import hero from "@/assets/wolfz-peace.jpg";
 import about from "@/assets/wolfz-about.jpg";
-import authority from "@/assets/wolfz-stage-mic.jpg";
+import authority from "@/assets/wolfz-authority-new.png";
 import caster from "@/assets/wolfz-caster.png";
 import broadcast from "@/assets/wolfz-broadcast.png";
 import human from "@/assets/wolfz-human.png";

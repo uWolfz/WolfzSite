@@ -186,9 +186,9 @@ export function Arretados() {
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="space-y-4 text-muted-foreground">
             <p>{arretadosData.intro}</p>
-            <div className="flex flex-wrap gap-2 pt-2">
+            <div className="flex-wrap gap-2 pt-2 flex items-start justify-start">
               {arretadosData.process.map((p, i) => (
-                <span key={p} className="rounded-full border border-arretados-yellow/30 bg-arretados-yellow/5 px-3 py-1 text-sm text-arretados-yellow">
+                <span key={p} className="rounded-full border-arretados-yellow/30 bg-arretados-yellow/5 px-3 py-1 text-sm text-arretados-yellow text-center border-4">
                   {i + 1}. {p}
                 </span>
               ))}
@@ -251,7 +251,7 @@ export function Arretados() {
             <CTA href={contactLinks.arretados.site} variant="cyan">Saiba mais sobre a Arretados</CTA>
             <CTA href={contactLinks.arretados.instagram} variant="outline">Ver Arretados no Instagram</CTA>
           </div>
-          <p className="mt-4 text-xs text-muted-foreground">Contato Arretados: {contactLinks.arretados.email}</p>
+          <p className="mt-4 text-xs text-muted-foreground">Contato da Arretados: {contactLinks.arretados.email}</p>
         </div>
       </div>
     </section>
@@ -296,7 +296,7 @@ export function SocialSection() {
         {socialStats.map((p) => {
           const Icon = iconMap[p.icon] ?? Play;
           return (
-            <div key={p.key} className="flex flex-col rounded-2xl border border-border bg-card p-5">
+            <div key={p.key} className="flex-col rounded-2xl border border-border bg-card p-5 flex items-start justify-start px-[20px]">
               <div className="flex items-center justify-between">
                 <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-cyan/10 text-cyan">
                   <Icon className="h-5 w-5" aria-hidden="true" />

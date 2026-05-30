@@ -22,7 +22,7 @@ export const featuredWorks: Work[] = [
   // 2025
   { name: "Call of Duty: Mobile World Championship 2025", tag: "Narração", area: "COD Mobile", year: "2025" },
   { name: "World Series of Warzone 2025 — Global Finals", tag: "Narração", area: "Warzone", year: "2025" },
-  { name: "Palco Monster Energy BGS 2025 — Call of Duty: Black Ops 6", tag: "Apresentação", area: "BGS", year: "2025" },
+  { name: "Palco Monster Energy BGS 2025 — Call of Duty: Multijogador", tag: "Apresentação", area: "BGS", year: "2025" },
   { name: "Palco ExitLag BGS 2025 — Valorant", tag: "Apresentação", area: "BGS", year: "2025" },
   { name: "Host HAVIT — BGS 2025", tag: "Apresentação", area: "BGS", year: "2025" },
   { name: "Esports World Cup 2025 — Black Ops 6", tag: "Narração", area: "EWC", year: "2025" },

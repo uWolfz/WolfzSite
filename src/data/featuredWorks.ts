@@ -1,32 +1,49 @@
 // ===========================================================
-// TRABALHOS EM DESTAQUE — adicione/edite projetos aqui
-// category: Narração | Apresentação | Cobertura | Publicidade | Produção | Evento
+// TRABALHOS EM DESTAQUE — ordem: mais novos para mais antigos
+// tag: Narração | Apresentação | Cobertura | Publicidade | Produção | Evento | Watch party | Presencial
 // ===========================================================
 export interface Work {
   name: string;
-  category: string;
+  tag: string;
   area: string;
   year: string;
-  description?: string;
-  link?: string;
 }
 
 export const featuredWorks: Work[] = [
-  { name: "RMR Major GaulêsTV", category: "Narração", area: "CS2", year: "2023" },
-  { name: "Palco BGS / Desafio Monster — Hayashii x Stolen", category: "Apresentação", area: "Evento", year: "2023" },
-  { name: "Narrador oficial Activision — COD Mobile", category: "Narração", area: "COD Mobile", year: "2024" },
-  { name: "Narrador oficial Activision — Warzone", category: "Narração", area: "Warzone", year: "2024" },
-  { name: "EWC + GauTV", category: "Narração", area: "Warzone, BO6, R6 e Apex", year: "2024" },
-  { name: "CBCS e GamersClub", category: "Narração", area: "CS2", year: "2024" },
-  { name: "VCB com Galorys", category: "Narração", area: "Valorant", year: "2024" },
-  { name: "Aorus Gaming LATAM", category: "Narração", area: "CS2", year: "2024" },
-  { name: "Circuito Estadual Ferjee", category: "Narração", area: "CS2", year: "2024" },
-  { name: "Global Pro eSports", category: "Narração", area: "EA FC e Free Fire", year: "2024" },
-  { name: "BeGamers XP", category: "Narração", area: "Warzone", year: "2024" },
-  { name: "Masters ESL", category: "Narração", area: "COD Mobile", year: "2025" },
-  { name: "Host HAVIT", category: "Apresentação", area: "BGS 2025", year: "2025" },
-  { name: "Watch Party WSOW 2025", category: "Cobertura", area: "Warzone", year: "2025" },
-  { name: "SuperJúri do PEB", category: "Apresentação", area: "Evento", year: "2025" },
-  { name: "Lançamento RealMe", category: "Publicidade", area: "Marca", year: "2025" },
-  { name: "Cobertura TV Globo / Arena Gamer Shopping Riomar", category: "Cobertura", area: "Evento", year: "2025" },
+  // 2026
+  { name: "Saudi eLeague 2026: CODM", tag: "Narração", area: "COD Mobile", year: "2026" },
+  { name: "Garena Summer Invitational 2026", tag: "Narração", area: "COD Mobile", year: "2026" },
+  { name: "Global Pro eSports x Ulisses TV — Seleção Brasileira de Pro Clubs", tag: "Narração", area: "EA FC", year: "2026" },
+  { name: "LAN Login Arena x Arretados", tag: "Presencial", area: "CS2/Valorant/League of Legends", year: "2026" },
+  { name: "Call of Duty Mobile Major 2026 Spring/CDM Season 11", tag: "Narração", area: "COD Mobile", year: "2026" },
+  { name: "Aorus League 2026", tag: "Narração", area: "CS2", year: "2026" },
+  // 2025
+  { name: "Call of Duty: Mobile World Championship 2025", tag: "Narração", area: "COD Mobile", year: "2025" },
+  { name: "World Series of Warzone 2025 — Global Finals", tag: "Narração", area: "Warzone", year: "2025" },
+  { name: "Palco Monster Energy BGS 2025 — Black Ops 6", tag: "Apresentação", area: "BGS", year: "2025" },
+  { name: "Palco ExitLag BGS 2025 — Valorant", tag: "Apresentação", area: "BGS", year: "2025" },
+  { name: "Host HAVIT — BGS 2025", tag: "Apresentação", area: "BGS", year: "2025" },
+  { name: "Esports World Cup 2025 — Black Ops 6", tag: "Narração", area: "EWC", year: "2025" },
+  { name: "Saudi eLeague 2025: CODM Major 1 e Major 2", tag: "Narração", area: "COD Mobile", year: "2025" },
+  { name: "TV Globo/Arena Gamer Shopping Riomar", tag: "Cobertura", area: "TV", year: "2025" },
+  // 2024
+  { name: "Esports World Cup 2024 — Warzone, R6 e MWIII", tag: "Narração", area: "EWC", year: "2024" },
+  { name: "Call of Duty: Mobile World Championship 2024", tag: "Narração", area: "COD Mobile", year: "2024" },
+  { name: "BGS com a Ronaldo TV", tag: "Apresentação", area: "BGS", year: "2024" },
+  { name: "Major CS EU — GauTV", tag: "Narração", area: "CS2", year: "2024" },
+  { name: "PGL Major Copenhagen 2024 Qualifiers", tag: "Narração", area: "CS2", year: "2024" },
+  // 2023
+  { name: "BLAST R6 Major Atlanta 2023 com LOS Grandes", tag: "Narração", area: "Rainbow Six Siege", year: "2023" },
+  { name: "BLAST.tv Paris Major 2023: SA RMR Qualifier — GaulêsTV", tag: "Narração", area: "CS2", year: "2023" },
+  { name: "Intel Extreme Masters Rio 2023: SA Qualifier — O Plano", tag: "Narração", area: "CS2", year: "2023" },
+  { name: "Watch Party World Series of Warzone 2023", tag: "Watch party", area: "Warzone", year: "2023" },
+  { name: "Monster Energy Drink BGS 2023", tag: "Apresentação", area: "BGS", year: "2023" },
+  // 2022
+  { name: "Call of Duty: Mobile World Championship 2022", tag: "Narração", area: "COD Mobile", year: "2022" },
+  { name: "IEM Rio Major 2022", tag: "Cobertura", area: "CS2", year: "2022" },
+  { name: "CCXP 2022 — Fanta", tag: "Apresentação", area: "Marca", year: "2022" },
+  { name: "Lançamento de Call of Duty: Modern Warfare II Brasil", tag: "Publicidade", area: "Marca", year: "2022" },
+  // 2021/2020
+  { name: "Desafio do Hayashii — Call of Duty: Vanguard", tag: "Narração", area: "Call of Duty", year: "2021" },
+  { name: "ArenaOn: PandaPay Invitational 2020", tag: "Narração", area: "Black Ops Cold War", year: "2020" },
 ];

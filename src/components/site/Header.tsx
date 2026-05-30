@@ -4,14 +4,14 @@ import { contactLinks } from "@/data/contactLinks";
 import { images } from "@/data/images";
 
 const navItems = [
-  { label: "Início", href: "#inicio" },
-  { label: "Sobre", href: "#sobre" },
-  { label: "Serviços", href: "#servicos" },
-  { label: "Trabalhos", href: "#trabalhos" },
-  { label: "Arretados", href: "#arretados" },
-  { label: "Redes", href: "#redes" },
-  { label: "Trajetória", href: "#trajetoria" },
-  { label: "Contato", href: "#contato" },
+  { label: "Início", href: "/#inicio" },
+  { label: "Sobre", href: "/#sobre" },
+  { label: "Serviços", href: "/#servicos" },
+  { label: "Trabalhos", href: "/#trabalhos" },
+  { label: "Arretados", href: "/#arretados" },
+  { label: "Redes", href: "/#redes" },
+  { label: "Trajetória", href: "/#trajetoria" },
+  { label: "Contato", href: "/#contato" },
 ];
 
 export function Header() {
@@ -28,12 +28,16 @@ export function Header() {
   return (
     <header
       className={`fixed inset-x-0 top-0 z-40 transition-colors duration-300 ${
-        scrolled ? "border-b border-border bg-background/90 backdrop-blur-md" : "bg-transparent"
+        scrolled ? "border-b border-border bg-background/90 backdrop-blur-md" : "bg-background/40 backdrop-blur-sm"
       }`}
     >
       <nav className="mx-auto flex max-w-6xl items-center justify-between px-5 py-3 sm:px-8">
-        <a href="#inicio" className="flex items-center gap-2" aria-label="Wolfz — início">
-          <img src={images.logo} alt="Logo do Wolfz" className="h-10 w-10 rounded-md object-contain" />
+        <a href="/#inicio" className="flex items-center gap-2.5" aria-label="Wolfz — início">
+          <img
+            src={images.logo}
+            alt="Logo do Wolfz"
+            className="h-10 w-10 object-contain"
+          />
           <span className="font-display text-lg font-bold tracking-wide">WOLFZ</span>
         </a>
 
@@ -55,7 +59,7 @@ export function Header() {
             href={contactLinks.whatsapp}
             target="_blank"
             rel="noopener noreferrer"
-            className="hidden items-center gap-2 rounded-full bg-gradient-accent px-4 py-2 text-sm font-semibold text-primary-foreground shadow-glow transition-transform hover:scale-105 sm:flex"
+            className="hidden btn-base btn-cyan px-4 py-2 text-sm sm:inline-flex"
           >
             <MessageCircle className="h-4 w-4" aria-hidden="true" />
             Entre em contato
@@ -85,12 +89,13 @@ export function Header() {
                 </a>
               </li>
             ))}
-            <li className="pt-2">
+            <li className="pt-3">
               <a
                 href={contactLinks.whatsapp}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="flex items-center justify-center gap-2 rounded-full bg-gradient-accent px-4 py-2 text-sm font-semibold text-primary-foreground"
+                onClick={() => setOpen(false)}
+                className="btn-base btn-cyan w-full"
               >
                 <MessageCircle className="h-4 w-4" aria-hidden="true" />
                 Entre em contato

@@ -63,6 +63,12 @@
   --color-cyan: var(--cyan);
   --color-cyan-glow: var(--cyan-glow);
   --color-blue-deep: var(--blue-deep);
+  --color-blue: var(--blue);
+  --color-deep-blue: var(--deep-blue);
+  --color-navy: var(--navy);
+  --color-card-elevated: var(--card-elevated);
+  --color-arretados-red: var(--arretados-red);
+  --color-arretados-yellow: var(--arretados-yellow);
   --font-display: "Chakra Petch", sans-serif;
   --font-sans: "Inter", sans-serif;
 }
@@ -70,51 +76,64 @@
 :root {
   --radius: 0.75rem;
 
-  /* Dark base: black / graphite / very dark blue */
-  --background: oklch(0.16 0.02 250);
-  --foreground: oklch(0.97 0.005 240);
-  --card: oklch(0.21 0.025 255);
-  --card-foreground: oklch(0.97 0.005 240);
-  --popover: oklch(0.19 0.025 255);
-  --popover-foreground: oklch(0.97 0.005 240);
+  /* ===== Cores oficiais Wolfz (hex exato da marca) ===== */
+  --wolfz-navy: #091f3e;
+  --wolfz-cyan: #14b2f4;
+  --wolfz-blue: #0b7bde;
+  --wolfz-deep-blue: #084796;
+  --arretados-red: #f34025;
+  --arretados-yellow: #feb023;
 
-  /* Primary: cyan / turquoise neon accent */
-  --primary: oklch(0.78 0.15 210);
-  --primary-foreground: oklch(0.15 0.03 250);
+  /* Base escura */
+  --background: #05070b;
+  --foreground: #f8fbff;
+  --card: #0b1118;
+  --card-foreground: #f8fbff;
+  --card-elevated: #111a24;
+  --popover: #0b1118;
+  --popover-foreground: #f8fbff;
 
-  --secondary: oklch(0.27 0.03 255);
-  --secondary-foreground: oklch(0.97 0.005 240);
-  --muted: oklch(0.27 0.03 255);
-  --muted-foreground: oklch(0.72 0.02 235);
-  --accent: oklch(0.6 0.16 245);
-  --accent-foreground: oklch(0.98 0.005 240);
-  --destructive: oklch(0.6 0.22 25);
-  --destructive-foreground: oklch(0.98 0.005 240);
-  --border: oklch(0.32 0.03 250);
-  --input: oklch(0.3 0.03 250);
-  --ring: oklch(0.78 0.15 210);
-  --chart-1: oklch(0.78 0.15 210);
-  --chart-2: oklch(0.6 0.16 245);
-  --chart-3: oklch(0.7 0.13 195);
-  --chart-4: oklch(0.65 0.18 270);
-  --chart-5: oklch(0.8 0.12 220);
-  --sidebar: oklch(0.19 0.025 255);
-  --sidebar-foreground: oklch(0.97 0.005 240);
-  --sidebar-primary: oklch(0.78 0.15 210);
-  --sidebar-primary-foreground: oklch(0.15 0.03 250);
-  --sidebar-accent: oklch(0.27 0.03 255);
-  --sidebar-accent-foreground: oklch(0.97 0.005 240);
-  --sidebar-border: oklch(0.32 0.03 250);
-  --sidebar-ring: oklch(0.78 0.15 210);
+  /* Primário: ciano da marca */
+  --primary: #14b2f4;
+  --primary-foreground: #05070b;
 
-  /* Custom tokens */
-  --cyan: oklch(0.82 0.15 200);
-  --cyan-glow: oklch(0.88 0.13 195);
-  --blue-deep: oklch(0.12 0.03 255);
-  --gradient-hero: linear-gradient(135deg, oklch(0.12 0.03 255) 0%, oklch(0.18 0.04 240) 55%, oklch(0.22 0.06 220) 100%);
-  --gradient-accent: linear-gradient(120deg, var(--cyan) 0%, oklch(0.6 0.16 245) 100%);
-  --shadow-glow: 0 0 40px -8px color-mix(in oklab, var(--primary) 55%, transparent);
-  --shadow-card: 0 18px 50px -24px oklch(0 0 0 / 0.8);
+  --secondary: #111a24;
+  --secondary-foreground: #f8fbff;
+  --muted: #111a24;
+  --muted-foreground: #b8c4d6;
+  --accent: #0b7bde;
+  --accent-foreground: #ffffff;
+  --destructive: #f34025;
+  --destructive-foreground: #ffffff;
+  --border: #1c2a3c;
+  --input: #1c2a3c;
+  --ring: #14b2f4;
+  --chart-1: #14b2f4;
+  --chart-2: #0b7bde;
+  --chart-3: #084796;
+  --chart-4: #091f3e;
+  --chart-5: #7fd4ff;
+  --sidebar: #091f3e;
+  --sidebar-foreground: #f8fbff;
+  --sidebar-primary: #14b2f4;
+  --sidebar-primary-foreground: #05070b;
+  --sidebar-accent: #111a24;
+  --sidebar-accent-foreground: #f8fbff;
+  --sidebar-border: #1c2a3c;
+  --sidebar-ring: #14b2f4;
+
+  /* Tokens customizados */
+  --cyan: #14b2f4;
+  --cyan-glow: #7fd4ff;
+  --blue: #0b7bde;
+  --deep-blue: #084796;
+  --navy: #091f3e;
+  --blue-deep: #091f3e;
+  --gradient-hero: linear-gradient(135deg, #05070b 0%, #091f3e 100%);
+  --gradient-brand: linear-gradient(135deg, #091f3e 0%, #084796 55%, #0b7bde 100%);
+  --gradient-accent: linear-gradient(120deg, #14b2f4 0%, #0b7bde 100%);
+  --shadow-glow: 0 0 36px -10px color-mix(in oklab, var(--cyan) 60%, transparent);
+  --shadow-card: 0 18px 50px -24px rgba(0, 0, 0, 0.8);
 }
 
 @layer base {
@@ -149,4 +168,28 @@
       linear-gradient(90deg, color-mix(in oklab, var(--primary) 8%, transparent) 1px, transparent 1px);
     background-size: 48px 48px;
   }
+  /* Botões com contraste garantido (WCAG AA) */
+  .btn-base {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    border-radius: 9999px;
+    padding: 0.75rem 1.5rem;
+    font-weight: 600;
+    line-height: 1;
+    transition: transform 0.18s ease, background-color 0.18s ease, border-color 0.18s ease;
+  }
+  .btn-base:hover { transform: translateY(-2px); }
+  .btn-white { background: #ffffff; color: #05070b; }
+  .btn-white:hover { background: #e6f4ff; }
+  .btn-cyan { background: var(--cyan); color: #05070b; }
+  .btn-cyan:hover { background: #36c1ff; }
+  .btn-outline {
+    background: transparent;
+    color: #f8fbff;
+    border: 1.5px solid var(--cyan);
+  }
+  .btn-outline:hover { background: color-mix(in oklab, var(--cyan) 14%, transparent); }
+  .gradient-brand { background: var(--gradient-brand); }
 }

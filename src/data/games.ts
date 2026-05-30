@@ -1,5 +1,5 @@
 // ===========================================================
-// MODALIDADES E COMUNIDADES — edite a lista de jogos
+// JOGOS E COMUNIDADES — edite a lista de modalidades
 // ===========================================================
 export const games: string[] = [
   "Call of Duty: Mobile",

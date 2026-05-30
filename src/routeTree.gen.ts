@@ -10,6 +10,16 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
+import { Route as RedesSociaisRouteImport } from './routes/redes-sociais'
+import { Route as PublicidadeGamerRouteImport } from './routes/publicidade-gamer'
+import { Route as ProducaoEventosEsportsRouteImport } from './routes/producao-eventos-esports'
+import { Route as PalestrasEsportsRouteImport } from './routes/palestras-esports'
+import { Route as NarradorDeEsportsRouteImport } from './routes/narrador-de-esports'
+import { Route as LocucaoParaVideosRouteImport } from './routes/locucao-para-videos'
+import { Route as ContatoRouteImport } from './routes/contato'
+import { Route as CasterEsportsRouteImport } from './routes/caster-esports'
+import { Route as ArretadosRouteImport } from './routes/arretados'
+import { Route as ApresentadorEventosGamerRouteImport } from './routes/apresentador-eventos-gamer'
 import { Route as IndexRouteImport } from './routes/index'
 
 const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
@@ -17,6 +27,57 @@ const SitemapDotxmlRoute = SitemapDotxmlRouteImport.update({
   path: '/sitemap.xml',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RedesSociaisRoute = RedesSociaisRouteImport.update({
+  id: '/redes-sociais',
+  path: '/redes-sociais',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PublicidadeGamerRoute = PublicidadeGamerRouteImport.update({
+  id: '/publicidade-gamer',
+  path: '/publicidade-gamer',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProducaoEventosEsportsRoute = ProducaoEventosEsportsRouteImport.update({
+  id: '/producao-eventos-esports',
+  path: '/producao-eventos-esports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PalestrasEsportsRoute = PalestrasEsportsRouteImport.update({
+  id: '/palestras-esports',
+  path: '/palestras-esports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const NarradorDeEsportsRoute = NarradorDeEsportsRouteImport.update({
+  id: '/narrador-de-esports',
+  path: '/narrador-de-esports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const LocucaoParaVideosRoute = LocucaoParaVideosRouteImport.update({
+  id: '/locucao-para-videos',
+  path: '/locucao-para-videos',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContatoRoute = ContatoRouteImport.update({
+  id: '/contato',
+  path: '/contato',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const CasterEsportsRoute = CasterEsportsRouteImport.update({
+  id: '/caster-esports',
+  path: '/caster-esports',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ArretadosRoute = ArretadosRouteImport.update({
+  id: '/arretados',
+  path: '/arretados',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApresentadorEventosGamerRoute =
+  ApresentadorEventosGamerRouteImport.update({
+    id: '/apresentador-eventos-gamer',
+    path: '/apresentador-eventos-gamer',
+    getParentRoute: () => rootRouteImport,
+  } as any)
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
@@ -25,27 +86,104 @@ const IndexRoute = IndexRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/apresentador-eventos-gamer': typeof ApresentadorEventosGamerRoute
+  '/arretados': typeof ArretadosRoute
+  '/caster-esports': typeof CasterEsportsRoute
+  '/contato': typeof ContatoRoute
+  '/locucao-para-videos': typeof LocucaoParaVideosRoute
+  '/narrador-de-esports': typeof NarradorDeEsportsRoute
+  '/palestras-esports': typeof PalestrasEsportsRoute
+  '/producao-eventos-esports': typeof ProducaoEventosEsportsRoute
+  '/publicidade-gamer': typeof PublicidadeGamerRoute
+  '/redes-sociais': typeof RedesSociaisRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/apresentador-eventos-gamer': typeof ApresentadorEventosGamerRoute
+  '/arretados': typeof ArretadosRoute
+  '/caster-esports': typeof CasterEsportsRoute
+  '/contato': typeof ContatoRoute
+  '/locucao-para-videos': typeof LocucaoParaVideosRoute
+  '/narrador-de-esports': typeof NarradorDeEsportsRoute
+  '/palestras-esports': typeof PalestrasEsportsRoute
+  '/producao-eventos-esports': typeof ProducaoEventosEsportsRoute
+  '/publicidade-gamer': typeof PublicidadeGamerRoute
+  '/redes-sociais': typeof RedesSociaisRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/apresentador-eventos-gamer': typeof ApresentadorEventosGamerRoute
+  '/arretados': typeof ArretadosRoute
+  '/caster-esports': typeof CasterEsportsRoute
+  '/contato': typeof ContatoRoute
+  '/locucao-para-videos': typeof LocucaoParaVideosRoute
+  '/narrador-de-esports': typeof NarradorDeEsportsRoute
+  '/palestras-esports': typeof PalestrasEsportsRoute
+  '/producao-eventos-esports': typeof ProducaoEventosEsportsRoute
+  '/publicidade-gamer': typeof PublicidadeGamerRoute
+  '/redes-sociais': typeof RedesSociaisRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/sitemap.xml'
+  fullPaths:
+    | '/'
+    | '/apresentador-eventos-gamer'
+    | '/arretados'
+    | '/caster-esports'
+    | '/contato'
+    | '/locucao-para-videos'
+    | '/narrador-de-esports'
+    | '/palestras-esports'
+    | '/producao-eventos-esports'
+    | '/publicidade-gamer'
+    | '/redes-sociais'
+    | '/sitemap.xml'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/sitemap.xml'
-  id: '__root__' | '/' | '/sitemap.xml'
+  to:
+    | '/'
+    | '/apresentador-eventos-gamer'
+    | '/arretados'
+    | '/caster-esports'
+    | '/contato'
+    | '/locucao-para-videos'
+    | '/narrador-de-esports'
+    | '/palestras-esports'
+    | '/producao-eventos-esports'
+    | '/publicidade-gamer'
+    | '/redes-sociais'
+    | '/sitemap.xml'
+  id:
+    | '__root__'
+    | '/'
+    | '/apresentador-eventos-gamer'
+    | '/arretados'
+    | '/caster-esports'
+    | '/contato'
+    | '/locucao-para-videos'
+    | '/narrador-de-esports'
+    | '/palestras-esports'
+    | '/producao-eventos-esports'
+    | '/publicidade-gamer'
+    | '/redes-sociais'
+    | '/sitemap.xml'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  ApresentadorEventosGamerRoute: typeof ApresentadorEventosGamerRoute
+  ArretadosRoute: typeof ArretadosRoute
+  CasterEsportsRoute: typeof CasterEsportsRoute
+  ContatoRoute: typeof ContatoRoute
+  LocucaoParaVideosRoute: typeof LocucaoParaVideosRoute
+  NarradorDeEsportsRoute: typeof NarradorDeEsportsRoute
+  PalestrasEsportsRoute: typeof PalestrasEsportsRoute
+  ProducaoEventosEsportsRoute: typeof ProducaoEventosEsportsRoute
+  PublicidadeGamerRoute: typeof PublicidadeGamerRoute
+  RedesSociaisRoute: typeof RedesSociaisRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
 }
 
@@ -56,6 +194,76 @@ declare module '@tanstack/react-router' {
       path: '/sitemap.xml'
       fullPath: '/sitemap.xml'
       preLoaderRoute: typeof SitemapDotxmlRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/redes-sociais': {
+      id: '/redes-sociais'
+      path: '/redes-sociais'
+      fullPath: '/redes-sociais'
+      preLoaderRoute: typeof RedesSociaisRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/publicidade-gamer': {
+      id: '/publicidade-gamer'
+      path: '/publicidade-gamer'
+      fullPath: '/publicidade-gamer'
+      preLoaderRoute: typeof PublicidadeGamerRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/producao-eventos-esports': {
+      id: '/producao-eventos-esports'
+      path: '/producao-eventos-esports'
+      fullPath: '/producao-eventos-esports'
+      preLoaderRoute: typeof ProducaoEventosEsportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/palestras-esports': {
+      id: '/palestras-esports'
+      path: '/palestras-esports'
+      fullPath: '/palestras-esports'
+      preLoaderRoute: typeof PalestrasEsportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/narrador-de-esports': {
+      id: '/narrador-de-esports'
+      path: '/narrador-de-esports'
+      fullPath: '/narrador-de-esports'
+      preLoaderRoute: typeof NarradorDeEsportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/locucao-para-videos': {
+      id: '/locucao-para-videos'
+      path: '/locucao-para-videos'
+      fullPath: '/locucao-para-videos'
+      preLoaderRoute: typeof LocucaoParaVideosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contato': {
+      id: '/contato'
+      path: '/contato'
+      fullPath: '/contato'
+      preLoaderRoute: typeof ContatoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/caster-esports': {
+      id: '/caster-esports'
+      path: '/caster-esports'
+      fullPath: '/caster-esports'
+      preLoaderRoute: typeof CasterEsportsRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/arretados': {
+      id: '/arretados'
+      path: '/arretados'
+      fullPath: '/arretados'
+      preLoaderRoute: typeof ArretadosRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/apresentador-eventos-gamer': {
+      id: '/apresentador-eventos-gamer'
+      path: '/apresentador-eventos-gamer'
+      fullPath: '/apresentador-eventos-gamer'
+      preLoaderRoute: typeof ApresentadorEventosGamerRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/': {
@@ -70,6 +278,16 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  ApresentadorEventosGamerRoute: ApresentadorEventosGamerRoute,
+  ArretadosRoute: ArretadosRoute,
+  CasterEsportsRoute: CasterEsportsRoute,
+  ContatoRoute: ContatoRoute,
+  LocucaoParaVideosRoute: LocucaoParaVideosRoute,
+  NarradorDeEsportsRoute: NarradorDeEsportsRoute,
+  PalestrasEsportsRoute: PalestrasEsportsRoute,
+  ProducaoEventosEsportsRoute: ProducaoEventosEsportsRoute,
+  PublicidadeGamerRoute: PublicidadeGamerRoute,
+  RedesSociaisRoute: RedesSociaisRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
 }
 export const routeTree = rootRouteImport

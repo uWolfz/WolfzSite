@@ -186,9 +186,9 @@ export function Arretados() {
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="space-y-4 text-muted-foreground">
             <p>{arretadosData.intro}</p>
-            <div className="flex-wrap gap-2 pt-2 flex items-start justify-start">
+            <div className="grid grid-cols-2 gap-2 pt-2 sm:grid-cols-4">
               {arretadosData.process.map((p, i) => (
-                <span key={p} className="rounded-full border-arretados-yellow/30 bg-arretados-yellow/5 px-3 py-1 text-sm text-arretados-yellow text-center border-4">
+                <span key={p} className="flex items-center justify-center rounded-full border-4 border-arretados-yellow/30 bg-arretados-yellow/5 px-3 py-1 text-center text-sm text-arretados-yellow">
                   {i + 1}. {p}
                 </span>
               ))}
@@ -246,12 +246,12 @@ export function Arretados() {
 
         <div className="mt-12 rounded-2xl border border-arretados-yellow/25 bg-card-elevated p-6 text-center">
           <h3 className="text-xl font-bold">Quer produzir um campeonato ou evento?</h3>
-          <div className="mt-5 flex flex-wrap justify-center gap-3">
-            <WhatsAppCTA href={contactLinks.whatsapp} variant="white">Falar com Wolfz</WhatsAppCTA>
-            <CTA href={contactLinks.arretados.site} variant="cyan">Saiba mais sobre a Arretados</CTA>
-            <CTA href={contactLinks.arretados.instagram} variant="outline">Ver Arretados no Instagram</CTA>
+          <div className="mx-auto mt-5 grid max-w-3xl gap-3 sm:grid-cols-3">
+            <WhatsAppCTA href={contactLinks.whatsapp} variant="white" fullWidth>Falar com Wolfz</WhatsAppCTA>
+            <CTA href={contactLinks.arretados.site} variant="cyan" fullWidth>Saiba mais sobre a Arretados</CTA>
+            <CTA href={contactLinks.arretados.instagram} variant="outline" fullWidth>Ver Arretados no Instagram</CTA>
           </div>
-          <p className="mt-4 text-xs text-muted-foreground">Contato da Arretados: {contactLinks.arretados.email}</p>
+          <p className="mt-4 text-center text-xs text-muted-foreground">Contato da Arretados: {contactLinks.arretados.email}</p>
         </div>
       </div>
     </section>
@@ -292,7 +292,7 @@ export function SocialSection() {
       <p className="mb-8 inline-flex rounded-full border border-cyan/40 bg-cyan/5 px-4 py-2 font-semibold text-cyan">
         {totalFollowers}
       </p>
-      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {socialStats.map((p) => {
           const Icon = iconMap[p.icon] ?? Play;
           return (

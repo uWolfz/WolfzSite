@@ -35,7 +35,7 @@ export const arretadosData = {
       description: "Estrutura para arenas, palcos, lojas, prefeituras, marcas e comunidades.",
     },
   ],
-  process: ["Briefing", "Planejamento", "Operação", "Transmissão", "Entrega"],
+  process: ["Briefing", "Planejamento", "Operação", "Transmissão"],
   processText:
     "Cada projeto é montado conforme objetivo, público, jogo, orçamento e formato. A Arretados atende ações pontuais, campeonatos recorrentes e eventos mais complexos.",
 };

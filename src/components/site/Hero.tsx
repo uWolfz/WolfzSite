@@ -26,14 +26,14 @@ export function Hero() {
           <p className="mt-5 max-w-xl text-lg text-foreground/90">{profileData.heroSubtitle}</p>
           <p className="mt-3 max-w-xl text-muted-foreground">{profileData.heroSupport}</p>
 
-          <div className="mt-8 flex flex-wrap gap-3">
-            <a href={contactLinks.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-base btn-white shadow-glow">
+          <div className="mt-8 grid max-w-xl gap-3 sm:grid-cols-3">
+            <a href={contactLinks.whatsapp} target="_blank" rel="noopener noreferrer" className="btn-base btn-white shadow-glow w-full">
               <MessageCircle className="h-5 w-5" aria-hidden="true" /> Entre em contato
             </a>
-            <a href="/#trabalhos" className="btn-base btn-cyan">
+            <a href="/#trabalhos" className="btn-base btn-cyan w-full">
               <Briefcase className="h-5 w-5" aria-hidden="true" /> Ver trabalhos
             </a>
-            <a href="/#servicos" className="btn-base btn-outline">
+            <a href="/#servicos" className="btn-base btn-outline w-full">
               <Sparkles className="h-5 w-5" aria-hidden="true" /> Conhecer serviços
             </a>
           </div>

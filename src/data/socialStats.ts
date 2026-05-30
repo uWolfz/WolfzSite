@@ -72,18 +72,4 @@ export const socialStats: SocialPlatform[] = [
       { value: "3.5K", label: "visitas ao perfil" },
     ],
   },
-  {
-    key: "linkedin",
-    icon: "Linkedin",
-    name: "LinkedIn",
-    handle: "Iago “Wolfz” Matheus",
-    url: "https://www.linkedin.com/in/iagowolfzmatheus/",
-    headline: "Perfil profissional",
-    usage: "Carreira, networking e parcerias comerciais no mercado gamer.",
-    metrics: [
-      { value: "Carreira", label: "trajetória" },
-      { value: "Networking", label: "mercado gamer" },
-      { value: "Parcerias", label: "marcas e eventos" },
-    ],
-  },
 ];

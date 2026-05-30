@@ -6,9 +6,9 @@ export const adFormats: string[] = [
   "Stories com link",
   "Lives patrocinadas",
   "Vídeo dedicado",
-  "Inserções em vídeos",
+  "Inserções no YouTube",
   "Pre-roll",
-  "Banner, comentário fixado e descrição no YouTube",
+  "Banner, comentário fixado e descrição",
   "Cobertura de evento",
   "Presença em palco",
   "Ativações mensais",
@@ -30,30 +30,30 @@ export const talkTopics: string[] = [
 export const faq: { q: string; a: string }[] = [
   {
     q: "Quem é Wolfz?",
-    a: "Wolfz é Iago Matheus, narrador, caster, apresentador, criador de conteúdo e produtor de experiências em eSports, natural de Aracaju, Sergipe.",
+    a: "Wolfz é Iago Matheus, narrador, caster, apresentador, criador de conteúdo e produtor de projetos em eSports, natural de Aracaju, Sergipe.",
   },
   {
     q: "Como contratar Wolfz para narrar um campeonato?",
-    a: "Basta entrar em contato pelo WhatsApp ou e-mail informando o jogo, formato (online ou presencial) e as datas. A proposta é enviada conforme o projeto.",
+    a: "Entre em contato pelo WhatsApp ou e-mail informando jogo, formato, data, duração e se o projeto é online, presencial ou híbrido.",
   },
   {
     q: "Wolfz faz apresentação de eventos presenciais?",
-    a: "Sim. Atua como host e mestre de cerimônias em palcos, arenas, ativações, painéis e lançamentos de marca.",
+    a: "Sim. Atua como apresentador, host e mestre de cerimônias em palcos, arenas, ativações, painéis e lançamentos.",
   },
   {
     q: "Wolfz faz locução para vídeos?",
-    a: "Sim. Locução e narração personalizada para vídeos institucionais, trailers, anúncios, highlights e conteúdos promocionais.",
+    a: "Sim. Faz locução para vídeos institucionais, trailers, anúncios, highlights, chamadas e peças promocionais.",
   },
   {
     q: "Wolfz trabalha com publicidade gamer?",
-    a: "Sim. Campanhas com linguagem nativa em reels, stories, lives, vídeos dedicados e ativações multiplataforma.",
+    a: "Sim. As entregas podem incluir reels, stories, lives, vídeos dedicados, inserções, cobertura de eventos e campanhas multiplataforma.",
   },
   {
     q: "O que é a Arretados?",
-    a: "É a produtora audiovisual especializada em eSports ligada ao Wolfz, focada em organização de campeonatos, broadcasting, produção e conteúdo.",
+    a: "A Arretados é uma produtora audiovisual especializada em eSports, ligada ao Wolfz, com foco em campeonatos, transmissões, operação e conteúdo.",
   },
   {
     q: "Como solicitar uma proposta?",
-    a: "Pelo WhatsApp +55 79 99941-6016 ou pelo e-mail playerwolfz@gmail.com. Os valores são informados conforme o escopo de cada projeto.",
+    a: "Pelo WhatsApp +55 79 99941-6016 ou pelo e-mail playerwolfz@gmail.com. A proposta é montada conforme escopo, formato e objetivo do projeto.",
   },
 ];

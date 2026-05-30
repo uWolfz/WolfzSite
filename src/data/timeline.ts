@@ -30,7 +30,7 @@ export const timeline: TimelineEntry[] = [
       "Host HAVIT — BGS 2025",
       "Watch Party WSOW 2025",
       "ALGS 2025 Midseason Playoffs/Esports World Cup 2025",
-      "Esports World Cup 2025 — Call of Duty: Black Ops 6",
+      "Esports World Cup 2025 — Call of Duty: Multijogador",
       "Saudi eLeague 2025: CODM Major 1 e Major 2",
       "Sergipe Gamer",
       "TV Globo/Arena Gamer Shopping Riomar",

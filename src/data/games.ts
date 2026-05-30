@@ -4,7 +4,7 @@
 export const games: string[] = [
   "Call of Duty: Mobile",
   "Call of Duty: Warzone",
-  "Call of Duty: Black Ops 6",
+  "Call of Duty: Multijogador",
   "Counter-Strike 2",
   "Valorant",
   "Rainbow Six Siege",
@@ -16,6 +16,6 @@ export const games: string[] = [
   "League of Legends",
   "Jogos mobile",
   "Futebol digital",
-  "Comunidades competitivas",
+  "Rematch",
   "Eventos presenciais",
 ];

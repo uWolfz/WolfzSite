@@ -12,9 +12,16 @@ export function Hero() {
 
       <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-16 pt-28 sm:px-8 lg:grid-cols-[1.1fr_0.9fr] lg:pb-24 lg:pt-36">
         <div>
-          <p className="mb-5 inline-flex rounded-full border border-cyan/40 bg-cyan/5 px-4 py-1.5 text-xs font-semibold uppercase tracking-[0.18em] text-cyan">
-            {profileData.heroTag}
-          </p>
+          <ul className="mb-5 flex flex-wrap gap-2">
+            {profileData.heroChips.map((chip) => (
+              <li
+                key={chip}
+                className="rounded-full border border-cyan/40 bg-cyan/5 px-3.5 py-1.5 text-xs font-semibold uppercase tracking-[0.16em] text-cyan"
+              >
+                {chip}
+              </li>
+            ))}
+          </ul>
           <h1 className="text-4xl font-bold leading-[1.08] sm:text-5xl">{profileData.heroTitle}</h1>
           <p className="mt-5 max-w-xl text-lg text-foreground/90">{profileData.heroSubtitle}</p>
           <p className="mt-3 max-w-xl text-muted-foreground">{profileData.heroSupport}</p>

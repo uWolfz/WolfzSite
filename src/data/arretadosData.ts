@@ -5,31 +5,33 @@
 export const arretadosData = {
   title: "Arretados: produção de campeonatos, transmissões e experiências em eSports",
   subtitle:
-    "A produtora ligada ao Wolfz para projetos que precisam sair do briefing e chegar na transmissão com estrutura, operação e entrega.",
+    "A produtora ligada a Wolfz para projetos que precisam de planejamento, operação e entrega no universo dos eSports.",
   intro:
-    "A Arretados é a produtora ligada ao Wolfz para projetos que precisam de planejamento, operação e entrega no universo dos eSports. A atuação passa por campeonatos, ligas, transmissões ao vivo, eventos presenciais, experiências híbridas e conteúdo para marcas e comunidades.",
-  support:
-    "Do briefing à entrega, a Arretados cuida da estrutura competitiva, operação, transmissão, talentos, bastidores e conexão com o público.",
-  // O que a Arretados entrega
+    "A Arretados atua na criação, operação e transmissão de campeonatos, ligas, eventos presenciais, experiências híbridas e conteúdos para marcas e comunidades gamer.",
+  // O que a Arretados entrega — 6 cards
   services: [
     {
       title: "Organização de campeonatos",
       description: "Planejamento, formato competitivo, regras, inscrições e execução.",
     },
     {
-      title: "Operação de ligas e campeonatos",
-      description: "Administração de partidas, arbitragem, suporte competitivo e bastidores.",
+      title: "Operação competitiva",
+      description: "Administração de partidas, arbitragem, suporte aos times e bastidores.",
     },
     {
-      title: "Transmissão e produção",
-      description: "Live, direção de cena, narração, identidade visual e entrega técnica.",
+      title: "Transmissão ao vivo",
+      description: "Estrutura de live, narração, direção de cena e acompanhamento do evento.",
+    },
+    {
+      title: "Identidade de transmissão",
+      description: "Artes, telas de transmissão, identidade visual e elementos de broadcast.",
     },
     {
       title: "Conteúdo e cobertura",
-      description: "Bastidores, cortes, ativações, cobertura alternativa e presença digital.",
+      description: "Bastidores, cortes, ativações, criadores e presença digital.",
     },
     {
-      title: "Eventos presenciais e híbridos",
+      title: "Eventos presenciais/híbridos",
       description: "Estrutura para arenas, palcos, lojas, prefeituras, marcas e comunidades.",
     },
   ],

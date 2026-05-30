@@ -6,6 +6,7 @@ export const profileData = {
   realName: "Iago Matheus",
   location: "Aracaju, Sergipe, Brasil",
   heroTag: "Narrador • Apresentador • Creator • Produção de eSports",
+  heroChips: ["Narração", "Palco", "Conteúdo", "Produção"],
   heroTitle: "Wolfz: voz, presença e leitura de jogo para o mercado gamer.",
   heroSubtitle:
     "Narração, apresentação, conteúdo e produção para campeonatos, eventos, marcas e comunidades de eSports.",
@@ -20,17 +21,17 @@ export const profileData = {
     { value: "11.6K", label: "seguidores no X/Twitter" },
     { value: "Online, presencial e híbrido", label: "formatos de atuação" },
   ],
-  // Bio (seção Sobre)
+  // Bio (seção Sobre) — 3ª pessoa
   about: [
-    "Me chamo Iago Matheus, sou natural de Aracaju, Sergipe, e no cenário dos eSports sou conhecido como Wolfz. Trabalho com narração, apresentação, criação de conteúdo, comentários, análise e produção de projetos no mercado gamer.",
-    "Minha entrega combina ritmo de transmissão, leitura competitiva e comunicação direta. O foco é fazer o público entender o que está acontecendo, torcer junto e se conectar com o jogo, com o evento ou com a marca.",
-    "Com base forte no Nordeste e atuação nacional, participo de campeonatos, eventos presenciais, watch parties, coberturas, ativações e campanhas para diferentes comunidades.",
+    "Iago “Wolfz” Matheus é narrador, caster, apresentador, criador de conteúdo e produtor de projetos em eSports, natural de Aracaju, Sergipe.",
+    "Sua atuação combina ritmo de transmissão, visão competitiva e comunicação direta com a comunidade gamer. O foco é tornar campeonatos, eventos e campanhas mais claros, envolventes e fáceis de acompanhar.",
+    "Com base forte no Nordeste e atuação nacional, Wolfz participa de campeonatos, eventos presenciais, watch parties, coberturas, ativações e campanhas para diferentes comunidades.",
   ],
-  // Diferenciais da seção Sobre
+  // Diferenciais da seção Sobre — 6 cards
   differentials: [
-    "Leitura de jogo",
+    "6 anos de experiência",
     "Presença de palco",
-    "Comunicação com comunidade gamer",
+    "Comunicação gamer",
     "Experiência online/presencial",
     "Conteúdo multiplataforma",
     "Base forte no Nordeste",

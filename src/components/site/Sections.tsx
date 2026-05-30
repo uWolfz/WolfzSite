@@ -37,7 +37,7 @@ export function About() {
           />
         </Reveal>
         <div>
-          <SectionHeading eyebrow="Sobre" title="Quem é Wolfz" />
+          <SectionHeading eyebrow="Sobre" title="Quem é Wolfz?" />
           <div className="space-y-4 text-muted-foreground">
             {profileData.about.map((p) => (
               <p key={p.slice(0, 24)}>{p}</p>
@@ -65,8 +65,8 @@ export function Services() {
     <Section id="servicos">
       <SectionHeading
         eyebrow="Serviços"
-        title="O que eu posso entregar"
-        subtitle="Soluções para campeonatos, eventos, marcas, produtoras e projetos que querem se comunicar com o público gamer de forma natural e profissional."
+        title="O que Wolfz entrega?"
+        subtitle="Serviços para campeonatos, eventos, marcas, produtoras e projetos que precisam falar com o público gamer de forma clara, natural e profissional."
       />
       <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
         {services.map((s) => {
@@ -104,7 +104,7 @@ export function Services() {
         })}
       </div>
       <div className="mt-10 flex flex-col items-center gap-4 rounded-2xl border border-cyan/30 bg-gradient-to-r from-card to-card-elevated p-6 text-center sm:flex-row sm:justify-between sm:text-left">
-        <p className="text-lg font-semibold">Quer levar o Wolfz para seu projeto?</p>
+        <p className="text-lg font-semibold">Quer levar Wolfz para seu projeto?</p>
         <WhatsAppCTA href={contactLinks.whatsapp} variant="cyan">Solicitar proposta</WhatsAppCTA>
       </div>
     </Section>
@@ -132,7 +132,7 @@ export function FeaturedWorks() {
       <SectionHeading
         eyebrow="Portfólio"
         title="Trabalhos em destaque"
-        subtitle="Projetos que conectam transmissão, palco, conteúdo, cobertura e marcas."
+        subtitle="Uma curadoria de projetos que conectam transmissão, palco, conteúdo, cobertura e marcas."
       />
       <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {list.map((w) => (
@@ -185,7 +185,6 @@ export function Arretados() {
         <div className="grid gap-8 lg:grid-cols-2">
           <div className="space-y-4 text-muted-foreground">
             <p>{arretadosData.intro}</p>
-            <p>{arretadosData.support}</p>
             <div className="flex flex-wrap gap-2 pt-2">
               {arretadosData.process.map((p, i) => (
                 <span key={p} className="rounded-full border border-arretados-yellow/30 bg-arretados-yellow/5 px-3 py-1 text-sm text-arretados-yellow">
@@ -366,9 +365,9 @@ export function TalksSection() {
       <p className="mb-7 max-w-2xl text-muted-foreground">
         Wolfz participa de eventos, talks e painéis sobre carreira, criação de conteúdo, comunidades, bastidores de transmissão e oportunidades no mercado gamer.
       </p>
-      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
         {talkTopics.map((t) => (
-          <div key={t} className="flex items-center rounded-xl border border-border bg-card p-4 text-sm font-medium">
+          <div key={t} className="flex items-center justify-center rounded-xl border border-border bg-card p-4 text-center text-sm font-medium">
             {t}
           </div>
         ))}
@@ -411,7 +410,11 @@ function YearAccordion({ entry, defaultOpen }: { entry: { period: string; items:
 export function TimelineSection() {
   return (
     <Section id="trajetoria" className="bg-card/30">
-      <SectionHeading eyebrow="Histórico" title="Trajetória" subtitle="Das experiências mais recentes às mais antigas." />
+      <SectionHeading
+        eyebrow="Histórico"
+        title="Experiências que construíram a história de Wolfz"
+        subtitle="Uma curadoria dos campeonatos, transmissões, eventos e projetos que marcaram a trajetória de Wolfz, dos trabalhos mais recentes aos primeiros passos."
+      />
       <div className="grid gap-3">
         {timeline.map((entry, idx) => (
           <YearAccordion key={entry.period} entry={entry} defaultOpen={idx === 0} />
@@ -488,7 +491,7 @@ export function ContactSection() {
             </div>
             <div className="rounded-xl border border-white/15 bg-background/30 p-4">
               <p className="text-xs text-foreground/70">LinkedIn</p>
-              <p className="font-semibold">Iago Wolfz Matheus</p>
+              <p className="font-semibold">Iago “Wolfz” Matheus</p>
             </div>
           </div>
         </div>
@@ -533,9 +536,9 @@ export function Footer() {
         </div>
 
         <div className="mt-8 border-t border-border pt-6 text-sm text-muted-foreground">
-          <p className="font-semibold text-foreground">© 2026 Wolfz/Iago Matheus. Todos os direitos reservados.</p>
+          <p className="font-semibold text-foreground">© 2026 Wolfz. Todos os direitos reservados.</p>
           <p className="mt-2 max-w-3xl">
-            Todo o conteúdo deste site, incluindo imagens, textos, identidade, vídeos, materiais comerciais e informações profissionais de Wolfz/Iago Matheus, é protegido por direitos autorais. O uso, reprodução ou distribuição sem autorização prévia não é permitido.
+            Todo o conteúdo deste site, incluindo imagens, textos, identidade, vídeos, materiais comerciais e informações profissionais de Iago “Wolfz” Matheus, é protegido por direitos autorais. O uso, reprodução ou distribuição sem autorização prévia não é permitido.
           </p>
           <p className="mt-3">Contato: {contactLinks.email} · {contactLinks.whatsappDisplay}</p>
           <p className="mt-1">Redes: {contactLinks.handle}</p>

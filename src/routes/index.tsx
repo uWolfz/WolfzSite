@@ -34,7 +34,6 @@ export const Route = createFileRoute("/")({
       { name: "twitter:title", content: title },
       { name: "twitter:description", content: description },
     ],
-    links: [{ rel: "canonical", href: "/" }],
     links: [{ rel: "canonical", href: "https://wolfz.lovable.app/" }],
     scripts: [
       {

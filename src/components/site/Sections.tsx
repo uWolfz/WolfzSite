@@ -2,7 +2,8 @@ import { useState } from "react";
 import {
   MessageCircle, Mail, Play, Camera, Briefcase, AtSign, Music2,
   Mic, Presentation, Video, Megaphone, Tv, Users, Radio, GraduationCap,
-  ExternalLink, ChevronDown, ArrowRight, type LucideIcon,
+  ExternalLink, ChevronDown, ArrowRight,
+  Youtube, Instagram, Linkedin, type LucideIcon,
 } from "lucide-react";
 import { Section, SectionHeading, Reveal } from "./Section";
 import { CTA, WhatsAppCTA } from "./CTA";
@@ -20,7 +21,7 @@ import { images } from "@/data/images";
 
 const iconMap: Record<string, LucideIcon> = {
   Mic, Presentation, Video, Megaphone, Tv, Users, Radio, GraduationCap,
-  Youtube: Play, Instagram: Camera, Twitter: AtSign, Music2, Linkedin: Briefcase,
+  Youtube, Instagram, Twitter: AtSign, Music2, Linkedin,
 };
 
 // ===================== SOBRE =====================

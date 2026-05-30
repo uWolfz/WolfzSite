@@ -35,6 +35,7 @@ export const Route = createFileRoute("/")({
       { name: "twitter:description", content: description },
     ],
     links: [{ rel: "canonical", href: "/" }],
+    links: [{ rel: "canonical", href: "https://wolfz.lovable.app/" }],
     scripts: [
       {
         type: "application/ld+json",
@@ -52,6 +53,7 @@ export const Route = createFileRoute("/")({
                 "https://instagram.com/uwolfz",
                 "https://twitter.com/uwolfz",
                 "https://www.tiktok.com/@uwolfz",
+                "https://www.linkedin.com/in/iagowolfzmatheus/",
               ],
             },
             {
@@ -61,12 +63,17 @@ export const Route = createFileRoute("/")({
               makesOffer: [
                 "Narração de eSports", "Apresentação de eventos", "Locução",
                 "Publicidade gamer", "Produção de eventos de eSports", "Palestras",
+                "Cobertura e watch party",
               ].map((s) => ({ "@type": "Offer", itemOffered: { "@type": "Service", name: s } })),
             },
             {
               "@type": "Organization",
               name: "Arretados",
               description: "Produtora audiovisual especializada em eSports",
+              sameAs: [
+                "https://www.arretados.com.br",
+                "https://www.instagram.com/arretados.gg/",
+              ],
             },
             {
               "@type": "FAQPage",

@@ -12,15 +12,17 @@ export interface Work {
 export const featuredWorks: Work[] = [
   // 2026
   { name: "Saudi eLeague 2026: CODM", tag: "Narração", area: "COD Mobile", year: "2026" },
-  { name: "Garena Summer Invitational 2026", tag: "Narração", area: "COD Mobile", year: "2026" },
+  { name: "Garena Summer Invitational 2026 — Playoffs", tag: "Narração", area: "COD Mobile", year: "2026" },
   { name: "Global Pro eSports x Ulisses TV — Seleção Brasileira de Pro Clubs", tag: "Narração", area: "EA FC", year: "2026" },
-  { name: "LAN Login Arena x Arretados", tag: "Presencial", area: "CS2/Valorant/League of Legends", year: "2026" },
+  { name: "LAN Login Arena x Arretados — CS2", tag: "Arretados", area: "CS2", year: "2026" },
+  { name: "LAN Login Arena x Arretados — Valorant", tag: "Arretados", area: "Valorant", year: "2026" },
+  { name: "LAN Login Arena x Arretados — League of Legends", tag: "Arretados", area: "League of Legends", year: "2026" },
   { name: "Call of Duty Mobile Major 2026 Spring/CDM Season 11", tag: "Narração", area: "COD Mobile", year: "2026" },
-  { name: "Aorus League 2026", tag: "Narração", area: "CS2", year: "2026" },
+  { name: "Aorus League 2026 — Online Stage — CS2", tag: "Narração", area: "CS2", year: "2026" },
   // 2025
   { name: "Call of Duty: Mobile World Championship 2025", tag: "Narração", area: "COD Mobile", year: "2025" },
   { name: "World Series of Warzone 2025 — Global Finals", tag: "Narração", area: "Warzone", year: "2025" },
-  { name: "Palco Monster Energy BGS 2025 — Black Ops 6", tag: "Apresentação", area: "BGS", year: "2025" },
+  { name: "Palco Monster Energy BGS 2025 — Call of Duty: Black Ops 6", tag: "Apresentação", area: "BGS", year: "2025" },
   { name: "Palco ExitLag BGS 2025 — Valorant", tag: "Apresentação", area: "BGS", year: "2025" },
   { name: "Host HAVIT — BGS 2025", tag: "Apresentação", area: "BGS", year: "2025" },
   { name: "Esports World Cup 2025 — Black Ops 6", tag: "Narração", area: "EWC", year: "2025" },

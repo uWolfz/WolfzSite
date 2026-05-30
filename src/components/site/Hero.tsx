@@ -48,7 +48,7 @@ export function Hero() {
           <div className="absolute -inset-3 rounded-3xl bg-gradient-accent opacity-20 blur-2xl" aria-hidden="true" />
           <img
             src={images.hero}
-            alt="Wolfz narrando em um evento de eSports com headset e microfone"
+            alt="Wolfz sorrindo com headset gamer em ambiente com iluminação neon"
             className="relative aspect-[4/5] w-full rounded-3xl border border-border object-cover shadow-card"
             loading="eager"
           />

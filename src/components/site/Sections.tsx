@@ -335,7 +335,7 @@ export function AdsSection() {
       <div className="grid items-center gap-10 lg:grid-cols-2">
         <img
           src={images.authority}
-          alt="Wolfz em ensaio para campanhas e publicidade gamer"
+          alt="Wolfz narrando ao microfone em um evento de eSports"
           className="aspect-[4/5] w-full rounded-3xl border border-border object-cover shadow-card lg:aspect-square"
           loading="lazy"
         />

@@ -224,6 +224,11 @@ export function Arretados() {
                 <h4 className="text-sm font-semibold leading-snug">{e.name}</h4>
                 <p className="mt-1 text-xs text-muted-foreground">{e.scope}</p>
                 {e.client && <p className="mt-1 text-xs text-cyan">{e.client}</p>}
+                {e.tag && (
+                  <span className="mt-2 inline-flex w-fit rounded-full border border-arretados-yellow/40 bg-arretados-yellow/10 px-2.5 py-0.5 text-[10px] font-semibold uppercase tracking-wide text-arretados-yellow">
+                    {e.tag}
+                  </span>
+                )}
               </div>
             ))}
           </div>

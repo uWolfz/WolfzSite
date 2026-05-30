@@ -188,7 +188,7 @@ export function Arretados() {
             <p>{arretadosData.intro}</p>
             <div className="grid grid-cols-2 gap-2 pt-2 sm:grid-cols-4">
               {arretadosData.process.map((p, i) => (
-                <span key={p} className="flex items-center justify-center rounded-full border-4 border-arretados-yellow/30 bg-arretados-yellow/5 px-3 py-1 text-center text-sm text-arretados-yellow">
+                <span key={p} className="flex items-center justify-center rounded-full border-4 border-arretados-yellow/30 bg-arretados-yellow/5 px-3 py-1 text-center text-arretados-yellow text-xs">
                   {i + 1}. {p}
                 </span>
               ))}
@@ -544,7 +544,7 @@ export function Footer() {
         <div className="mt-8 border-t border-border pt-6 text-sm text-muted-foreground">
           <p className="font-semibold text-foreground">© 2026 Wolfz. Todos os direitos reservados.</p>
           <p className="mt-2 max-w-3xl">
-            Todo o conteúdo deste site, incluindo imagens, textos, identidade, vídeos, materiais comerciais e informações profissionais de Iago “Wolfz” Matheus, é protegido por direitos autorais. O uso, reprodução ou distribuição sem autorização prévia não é permitido.
+            Todo o conteúdo deste site — incluindo imagens, textos, identidade, vídeos, materiais comerciais e informações profissionais de Iago “Wolfz” Matheus — é protegido por direitos autorais e não pode ser utilizado, reproduzido ou distribuído sem autorização prévia.
           </p>
           <p className="mt-3">Contato: {contactLinks.email} · {contactLinks.whatsappDisplay}</p>
           <p className="mt-1">Redes: {contactLinks.handle}</p>

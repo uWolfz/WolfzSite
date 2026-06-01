@@ -13,7 +13,7 @@ export interface SocialPlatform {
   metrics: { value: string; label: string }[];
 }
 
-export const totalFollowers = "+102.9K seguidores somados";
+export const totalFollowers = "+103.3K seguidores somados";
 
 export const socialStats: SocialPlatform[] = [
   {
@@ -36,7 +36,7 @@ export const socialStats: SocialPlatform[] = [
     name: "Instagram",
     handle: "@uWolfz",
     url: "https://instagram.com/uwolfz",
-    headline: "33.8K seguidores",
+    headline: "33.9K seguidores",
     usage: "Reels, stories, campanhas, bastidores e ativações de marca.",
     metrics: [
       { value: "123K", label: "interações" },
@@ -50,7 +50,7 @@ export const socialStats: SocialPlatform[] = [
     name: "TikTok",
     handle: "@uWolfz",
     url: "https://www.tiktok.com/@uwolfz",
-    headline: "14.4K seguidores",
+    headline: "14.7K seguidores",
     usage: "Vídeos curtos, cortes, trends, highlights e alcance orgânico.",
     metrics: [
       { value: "523K", label: "curtidas totais" },

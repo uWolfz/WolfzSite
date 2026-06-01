@@ -146,7 +146,7 @@ export const landingSeo: Record<string, LandingSeo> = {
     intro:
       "Canais próprios para conteúdo, comunidade, campanhas, transmissões e ativações.",
     paragraphs: [
-      "+102.9K seguidores somados entre YouTube, Instagram, TikTok e X/Twitter.",
+      "+103.3K seguidores somados entre YouTube, Instagram, TikTok e X/Twitter.",
       "Números sujeitos a atualização conforme o período analisado.",
     ],
     sections: ["social", "ads"],

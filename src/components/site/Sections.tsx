@@ -418,7 +418,7 @@ export function TimelineSection() {
     <Section id="trajetoria" className="bg-card/30">
       <SectionHeading
         eyebrow="Histórico"
-        title="Experiências que construíram a história de Wolfz"
+        title="Experiências que construíram a história do Wolfz"
         subtitle="Uma curadoria dos campeonatos, transmissões, eventos e projetos que marcaram a trajetória de Wolfz, dos trabalhos mais recentes aos primeiros passos."
       />
       <div className="grid gap-3">

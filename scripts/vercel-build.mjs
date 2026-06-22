@@ -4,7 +4,7 @@ import { existsSync, rmSync, mkdirSync, cpSync } from "node:fs";
 // Build with the Vercel nitro preset (VERCEL is set by Vercel during builds)
 process.env.VERCEL = "1";
 console.log("[vercel-build] Running vite build...");
-execSync("vite build", { stdio: "inherit", env: process.env });
+execSync("npx vite build", { stdio: "inherit", env: process.env });
 
 const dist = "dist";
 const out = ".vercel/output";

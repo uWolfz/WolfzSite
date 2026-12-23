@@ -5,4 +5,4 @@
 - `site/`: páginas prontas, fotos, logos e estilo.
 - `fonte/contato.mjs`: roda na Vercel e coloca o e-mail da variável `EMAIL_CONTATO`.
 
-A pasta `src/` é do site antigo e não é usada nesta versão.
+A pasta `site-antigo/` guarda o código do site anterior e não é usada nesta versão.

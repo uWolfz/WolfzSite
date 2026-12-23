@@ -120,6 +120,9 @@ def pagina(pag, i):
     for k, n in enumerate(['Português', 'English', 'Español']):
         a = D.new_tag('a', href=P[pag][k], hreflang=HL[k], lang=HL[k]); a.string = n; q.append(a)
         if k == i: a['aria-current'] = 'true'
+    for t in b.select_one('main').find_all(string=re.compile(r'Counter-Strike( 2)?|[Cc]o-stream')):
+        if t.find_parent(['option', 'script', 'button', 'a', 'h1', 'h2']) or isinstance(t, Comment): continue
+        t.replace_with(BeautifulSoup(re.sub(r'Counter-Strike(?: 2)?|[Cc]o-streams?', lambda m: f'<nao-quebra>{m[0]}</nao-quebra>', html.escape(str(t), quote=False)), 'html.parser'))
     pre = ''; prim = True
     for m in b.select('img'):
         s = m['src']; m['src'] = '/' + s; foto = s.startswith('img/') and 'logo' not in s

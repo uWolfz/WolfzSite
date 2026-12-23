@@ -6,7 +6,7 @@ O e-mail de contato entra na publicação, por fonte/contato.mjs."""
 import copy, hashlib, html, json, os, re
 from bs4 import BeautifulSoup, Comment
 from PIL import Image
-AQUI = os.path.dirname(os.path.abspath(__file__)); S = os.path.normpath(os.path.join(AQUI, '..', 'site')); URL = 'https://wolfz.com.br'; DIA = '2026-12-22'
+AQUI = os.path.dirname(os.path.abspath(__file__)); S = os.path.normpath(os.path.join(AQUI, '..', 'site')); URL = 'https://www.wolfz.com.br'; DIA = '2026-12-22'
 P = {
  'inicio': ('/', '/en', '/es'), 'narracao': ('/narrador-de-esports', '/en/esports-caster', '/es/narrador-de-esports'),
  'apresentacao': ('/apresentador-eventos-gamer', '/en/event-host', '/es/presentador-de-eventos'),

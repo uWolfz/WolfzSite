@@ -6,7 +6,7 @@ O e-mail de contato entra na publicação, por fonte/contato.mjs."""
 import copy, hashlib, html, json, os, re
 from bs4 import BeautifulSoup, Comment
 from PIL import Image
-AQUI = os.path.dirname(os.path.abspath(__file__)); S = os.path.normpath(os.path.join(AQUI, '..', 'site')); URL = 'https://www.wolfz.com.br'; DIA = '2026-12-22'
+AQUI = os.path.dirname(os.path.abspath(__file__)); S = os.path.normpath(os.path.join(AQUI, '..', 'site')); URL = 'https://www.wolfz.com.br'; DIA = '2026-12-22'  # no schema.org a data precisa de hora e fuso (exigência do Google)
 P = {
  'inicio': ('/', '/en', '/es'), 'narracao': ('/narrador-de-esports', '/en/esports-caster', '/es/narrador-de-esports'),
  'apresentacao': ('/apresentador-eventos-gamer', '/en/event-host', '/es/presentador-de-eventos'),
@@ -82,7 +82,7 @@ def dados(pag, i):
           'address': {'@type': 'PostalAddress', 'addressLocality': 'Aracaju', 'addressRegion': 'SE', 'addressCountry': 'BR'}, 'worksFor': {'@type': 'Organization', 'name': 'Arretados', 'url': 'https://www.arretados.com.br'},
           'knowsAbout': ['Esports', 'Call of Duty: Mobile', 'Call of Duty: Warzone', 'Counter-Strike 2', 'Valorant', 'Free Fire'], 'sameAs': ['https://www.youtube.com/@uWolfz', 'https://www.instagram.com/uwolfz', 'https://www.tiktok.com/@uwolfz', 'https://x.com/uwolfz']},
          {'@type': 'WebSite', '@id': URL + '/#site', 'url': URL + '/', 'name': 'Wolfz', 'inLanguage': HL, 'publisher': w},
-         {'@type': {'sobre': 'ProfilePage', 'contato': 'ContactPage'}.get(pag, 'WebPage'), '@id': u + '#pagina', 'url': u, 'name': t, 'description': d, 'inLanguage': HL[i], 'isPartOf': {'@id': URL + '/#site'}, 'about': w, 'dateModified': DIA, **({'mainEntity': w} if pag == 'sobre' else {})}]
+         {'@type': {'sobre': 'ProfilePage', 'contato': 'ContactPage'}.get(pag, 'WebPage'), '@id': u + '#pagina', 'url': u, 'name': t, 'description': d, 'inLanguage': HL[i], 'isPartOf': {'@id': URL + '/#site'}, 'about': w, 'dateModified': DIA + 'T12:00:00-03:00', **({'mainEntity': w} if pag == 'sobre' else {})}]
     if pag in SV: g.append({'@type': 'Service', 'name': SV[pag][i], 'description': d, 'url': u, 'provider': w, 'areaServed': ['Brasil', 'Brazil', 'Brasil'][i]})
     if pag != 'inicio': g.append({'@type': 'BreadcrumbList', 'itemListElement': [{'@type': 'ListItem', 'position': 1, 'name': ['Início', 'Home', 'Inicio'][i], 'item': URL + P['inicio'][i]}, {'@type': 'ListItem', 'position': 2, 'name': t.split(' | ')[0], 'item': u}]})
     return json.dumps({'@context': 'https://schema.org', '@graph': g}, ensure_ascii=False).replace('</', '<\\/')
